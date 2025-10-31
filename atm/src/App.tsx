@@ -11,6 +11,7 @@ function App() {
   const navigate = useNavigate();
   const handleLogin = () => {
     if (!pin && pin.length < 4) return;
+
     if (pin === savedPin) {
       setLoggedIn(true);
       navigate("/dashboard");
